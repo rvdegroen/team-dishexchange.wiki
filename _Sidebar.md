@@ -4,7 +4,7 @@
 * [Job Stories](https://github.com/rvdegroen/Tech/wiki/story#job-story)
 * [Requirements](https://github.com/rvdegroen/Tech/wiki/requirements)
 * [Design & Styling](https://github.com/rvdegroen/Tech/wiki/design)
-* [Interface](https://github.com/rvdegroen/Tech/wiki/interface)\
+* [Interface](https://github.com/rvdegroen/Tech/wiki/interface)
 * [Final Iterations](https://github.com/rvdegroen/Tech/wiki/interface)
 
 ## Research Topics
