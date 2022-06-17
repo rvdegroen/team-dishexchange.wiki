@@ -1,18 +1,18 @@
 ## Concept
-* [Concept](https://github.com/rvdegroen/Tech/wiki/Ideas-&-Concept)
-* [Target Audience](https://github.com/rvdegroen/Tech/wiki/audience)
-* [Job Stories](https://github.com/rvdegroen/Tech/wiki/story#job-story)
-* [Requirements](https://github.com/rvdegroen/Tech/wiki/requirements)
-* [Design & Styling](https://github.com/rvdegroen/Tech/wiki/design)
-* [Interface](https://github.com/rvdegroen/Tech/wiki/interface)
-* [Final Iterations](https://github.com/rvdegroen/Tech/wiki/interface)
+* [Concept](https://github.com/rvdegroen/team-dishexchange/wiki/Concept)
+* [Target Audience](https://github.com/rvdegroen/team-dishexchange/wiki/Target-Audience)
+* [Job Stories](https://github.com/rvdegroen/team-dishexchange/wiki/Job-Stories)
+* [Requirements](https://github.com/rvdegroen/team-dishexchange/wiki/Requirements)
+* [Design & Styling](https://github.com/rvdegroen/team-dishexchange/wiki/Design-&-Styling)
+* [Interface](https://github.com/rvdegroen/team-dishexchange/wiki/Interface)
+* [Final Iterations](https://github.com/rvdegroen/team-dishexchange/wiki/Final-Iterations)
 
 ## Research Topics
-* [Proper Error Handling](https://github.com/rvdegroen/Tech/wiki/git)
-* [Node Mailer](https://github.com/rvdegroen/Tech/wiki/local)
-* [Mongoose](https://github.com/rvdegroen/Tech/wiki/linters)
-* [Passport](https://github.com/rvdegroen/Tech/wiki/deployment)
+* [Proper Error Handling](https://github.com/rvdegroen/team-dishexchange/wiki/Proper-Error-Handling)
+* [Node Mailer](https://github.com/rvdegroen/team-dishexchange/wiki/Node-Mailer)
+* [Mongoose](https://github.com/rvdegroen/team-dishexchange/wiki/Mongoose)
+* [Passport](https://github.com/rvdegroen/team-dishexchange/wiki/Passport)
 
 ## About our Team
-* [About us](https://github.com/rvdegroen/Tech/wiki/git)
-* [How did we work together?](https://github.com/rvdegroen/Tech/wiki/local)
+* [About us](https://github.com/rvdegroen/team-dishexchange/wiki/About-us)
+* [How did we work together?](https://github.com/rvdegroen/team-dishexchange/wiki/How-did-we-work-together%3F)
