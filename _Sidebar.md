@@ -1,5 +1,5 @@
 ## Concept
-* [Ideas & Concept](https://github.com/rvdegroen/Tech/wiki/Ideas-&-Concept)
+* [Concept](https://github.com/rvdegroen/Tech/wiki/Ideas-&-Concept)
 * [Target Audience](https://github.com/rvdegroen/Tech/wiki/audience)
 * [Job Stories](https://github.com/rvdegroen/Tech/wiki/story#job-story)
 * [Requirements](https://github.com/rvdegroen/Tech/wiki/requirements)
