@@ -1,1 +1,1 @@
-Welcome to the team-dishexchange wiki!
+Welcome to the wiki of our app: Dish Exchange.
