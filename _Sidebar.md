@@ -12,6 +12,7 @@
 * [Node Mailer](https://github.com/rvdegroen/team-dishexchange/wiki/Node-Mailer)
 * [Mongoose](https://github.com/rvdegroen/team-dishexchange/wiki/Mongoose)
 * [Passport](https://github.com/rvdegroen/team-dishexchange/wiki/Passport)
+* [Application Optimization](https://github.com/rvdegroen/team-dishexchange/wiki/Application-Optimization)
 
 ## About our Team
 * [About us](https://github.com/rvdegroen/team-dishexchange/wiki/About-us)
