@@ -14,16 +14,32 @@ Your application can also make a difference in bandwidth. This is more of an iss
 
 # Sass
 
+* What is it?
+* Why would you use it?
+* How do you use it?
+
 Written by: [Dave Dankwah](https://github.com/davidsd29)
 
 # Gulp
+
+* What is it?
+* Why would you use it?
+* How do you use it?
 
 Written by: [Roshnie de Groen](https://github.com/rvdegroen)
 
 # Parcel
 
+* What is it?
+* Why would you use it?
+* How do you use it?
+
 Written by: [Vanessa Choe](https://github.com/VanessaChoe)
 
 # Grunt
+
+* What is it?
+* Why would you use it?
+* How do you use it?
 
 Written by: [Ruben Finnerud](https://github.com/rubenfin)
