@@ -4,4 +4,26 @@
 
 # What is application optimization?
 
-Application Optimization basically means that the application is made smaller, also known as optimized. When you optimize your 
+Application Optimization basically means that the application is made smaller, also known as optimized.
+
+# Why would you optimize your application?
+
+Depending on your device and it's spect, you can make your application quicker for different devices. Usually if you have an older device for example, with worse specs, you can feel the difference when a application is optimized and when it's not. If it's optimized it will most likely be quicker than when it's not.
+
+Your application can also make a difference in bandwidth. This is more of an issue for financial purposes. If you have a larger bandwidth use, then your application will most likely cost more money, because you want users to be able to use your application, so you would need to pay more for more bandwidth.
+
+# Sass
+
+Written by: [Dave Dankwah](https://github.com/davidsd29)
+
+# Gulp
+
+Written by: [Roshnie de Groen](https://github.com/rvdegroen)
+
+# Parcel
+
+Written by: [Vanessa Choe](https://github.com/VanessaChoe)
+
+# Grunt
+
+Written by: [Ruben Finnerud](https://github.com/rubenfin)
