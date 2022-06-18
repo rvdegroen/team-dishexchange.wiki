@@ -1,6 +1,11 @@
 # Table of Contents
 
-- [title of whatever](#title-of-whatever)
+- [What is application optimization?](#what-is-application-optimization-)
+- [Why would you optimize your application?](#why-would-you-optimize-your-application-)
+- [Sass](#sass)
+- [Gulp](#gulp)
+- [Parcel](#parcel)
+- [Grunt](#grunt)
 
 # What is application optimization?
 
