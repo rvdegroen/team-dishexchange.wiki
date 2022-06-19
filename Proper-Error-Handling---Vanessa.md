@@ -6,11 +6,16 @@ What is error handling? Every developer has errors while running their code. Err
 
 One of the errors you can struggle with is programmer erros. An example of a programmer error is 
 (voorbeeld)
+..........
+..........
+..........
+..........
 
 **Genuine problems**
 
 The second error is a genuine problem, like when 
 (voorbeeld)
+..........
 
 
 
