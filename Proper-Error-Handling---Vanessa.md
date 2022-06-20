@@ -2,24 +2,29 @@
 
 What is error handling? Every developer has errors while running their code. Errors can be handled automatically by running alternative code to accomplish the same task or by informing the user or developer about the error. Trying to avoid and fixing these errors, is called error handling. There are two types of errors every developer has to deal with. Programmer errors and genuine problems. 
 
+**Operational errors**
+
+Operational errors are runtime problems whose results are expected and should be dealt with in a proper way. The application itself has no bugs, but developers need to handle these operational errors thoughtfully.
+
+Examples of operational errors:
+
+- _'failed to connect server'_
+- an invalid input for an API endpoint
+- parsing a string
+- _'out of memory'_
+- forgetting to validate user input
+- mistyping a variable name
+
+You can find some of these errors back in your terminal after running your code.
+
+Operational errors are a natural part of an application, and programmer errors are bugs caused by developers. A logical question that follows is
+
 **Programmer errors**
 
-One of the errors you can struggle with is programmer errors. Examples of a programmer errors are
-(voorbeeld)
-..........
-..........
-..........
-..........
-
-**Genuine problems**
-
-The second error is a genuine problem, like when 
-(voorbeeld)
-..........
+Programmar errors are unexpected errors in poorly written code. A common programmer error is for example _'undefined'_. To fix the error, the code needs to be changed by the developer. So Programmer errors are basically bugs caused by developers.
 
 
-
-The challenge is to handle thhese errors whitout creating other errors. Luckily, there are different ways to solve these errors with certain code. Let me explain each ways to you.
+The challenge is to handle these errors whitout creating other errors. Luckily, there are different ways to solve these errors with certain code. Let me explain each ways to you.
 
 ## Solving errors
 
@@ -68,13 +73,13 @@ Example of throw:
        {
          throw: "Error";
        }
-       catch(
+       catch
 
 **What did I use?**
 
-I used some of these code in this project, mainly the async callback because,
+In our project we used........................
 
 
 **Sources**
 
-Sources: [https://stackify.com/node-js-error-handling/](https://stackify.com/node-js-error-handling/), [https://www.codegrip.tech/productivity/how-to-implement-complete-error-handling/](https://www.codegrip.tech/productivity/how-to-implement-complete-error-handling/) , [https://www.codegrip.tech/productivity/how-to-implement-complete-error-handling/](https://www.codegrip.tech/productivity/how-to-implement-complete-error-handling/) , [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch)
+Sources: [https://stackify.com/node-js-error-handling/](https://stackify.com/node-js-error-handling/), [https://www.codegrip.tech/productivity/how-to-implement-complete-error-handling/](https://www.codegrip.tech/productivity/how-to-implement-complete-error-handling/) , [https://www.codegrip.tech/productivity/how-to-implement-complete-error-handling/](https://www.codegrip.tech/productivity/how-to-implement-complete-error-handling/) , [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch), [https://www.toptal.com/nodejs/node-js-error-handling](https://www.toptal.com/nodejs/node-js-error-handling)
