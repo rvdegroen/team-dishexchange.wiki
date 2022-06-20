@@ -9,7 +9,7 @@
 
 ## Research Topics
 * [Proper Error Handling](https://github.com/rvdegroen/team-dishexchange/wiki/Proper-Error-Handling---Vanessa)
-* [Node Mailer](https://github.com/rvdegroen/team-dishexchange/wiki/Node-Mailer)
+* [Helmet](https://github.com/rvdegroen/team-dishexchange/wiki/Helmet)
 * [Compress assets](https://github.com/rvdegroen/team-dishexchange/wiki/Compress-assets)
 * [Passport](https://github.com/rvdegroen/team-dishexchange/wiki/Passport)
 * [Application Optimization](https://github.com/rvdegroen/team-dishexchange/wiki/Application-Optimization)
