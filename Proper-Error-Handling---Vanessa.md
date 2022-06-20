@@ -23,8 +23,14 @@ Operational errors are a natural part of an application, and programmer errors a
 
 Programmar errors are unexpected errors in poorly written code. A common programmer error is for example _'undefined'_. To fix the error, the code needs to be changed by the developer. So Programmer errors are basically bugs caused by developers.
 
+Examples of Programmer errors:
 
-The challenge is to handle these errors whitout creating other errors. Luckily, there are different ways to solve these errors with certain code. Let me explain each ways to you.
+- forgetting characters like "," or ";"
+- wrong written callback
+- wrong written parameters
+- forgetting letters in names
+
+The challenge is to handle these errors whitout creating other errors. Luckily, there are different ways to solve these errors.
 
 ## Solving errors
 
