@@ -23,24 +23,24 @@ The challenge is to handle thhese errors whitout creating other errors. Luckily,
 
 ## Solving errors
 
-There are different ways to solve these errors and in this project I used: 
+In this project, I worked whit Node.js. Node.js is a templating language that you can use, to work with MongoDB. There are different ways in Node.js to solve errors: 
 
-**1. try...catch**
+**1. Error object**
 (voorbeeld)
 
-**2. throw**
+**2. Throw**
 (voorbeeld)
 
-**3. **
+**3. Name functions**
 (voorbeeld)
 
-**4.** 
+**4. Async callback errors** 
 (voorbeeld)
 
-**5.**
+**5. Try/catch**
 (voorbeeld)
 
-I used some of these code in this project, mainly ...................................
+I used some of these code in this project, mainly ................................... because .......................
 (voorbeeld)
 
 
