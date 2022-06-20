@@ -8,7 +8,7 @@
 * [Final Iterations](https://github.com/rvdegroen/team-dishexchange/wiki/Final-Iterations)
 
 ## Research Topics
-* [Proper Error Handling](https://github.com/rvdegroen/team-dishexchange/wiki/Proper-Error-Handling)
+* [Proper Error Handling](https://github.com/rvdegroen/team-dishexchange/wiki/Proper-Error-Handling---Vanessa)
 * [Node Mailer](https://github.com/rvdegroen/team-dishexchange/wiki/Node-Mailer)
 * [Compress assets](https://github.com/rvdegroen/team-dishexchange/wiki/Compress-assets)
 * [Passport](https://github.com/rvdegroen/team-dishexchange/wiki/Passport)
