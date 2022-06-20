@@ -35,9 +35,33 @@ Written by: [Roshnie de Groen](https://github.com/rvdegroen)
 
 # Parcel
 
-* What is it?
-* Why would you use it?
-* How do you use it?
+**What is Parcel?**
+
+
+**Why would you use Parcel?**
+
+..........
+
+Advantages of Parcel
+
+1. No configuration needed.
+2. Fast, everything is cached , so you never build the same code twice.
+3. Minifying JS, CSS and HTML.
+4. Optimization
+5. Code splitting into bundle
+
+   And many more!
+
+
+**How do you use Parcel?**
+
+For this project I focused on bundling css code into a dist folder. This is how I worked:
+
+1. Downloaded Bundle and watched some YouTube video's about Bundle.
+2. 
+3.
+4.
+5.
 
 Written by: [Vanessa Choe](https://github.com/VanessaChoe)
 
