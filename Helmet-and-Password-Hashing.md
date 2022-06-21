@@ -39,10 +39,12 @@ Password hashing is used to verify the integrity of your password, sent during l
 No users wants their actual password to be seen by others, it's simply not safe. Thats why we use a module like bcrypt to change the password to a set of random characters.
 
 We can use bcrypt by requiring it and using the function:
+
 ![bcrypt](https://github.com/rvdegroen/team-dishexchange/blob/gittest/static/images/uploads/bcrypt.png)
 
 We put in the text we want to hash, and next to it we will put a number also known as saltrounds, most the time people will use 10.
-Imagine we not put in a password of "mypassword123", after it gets hashed it will be displayed in the database like this "2b$10$2rRdWQD3QolOa9auZLXHmeIrFfTnW". So thats why we use password hashing
+Imagine we not put in a password of "mypassword123", after it gets hashed it will be displayed in the database like this
+"2b$10$2rRdWQD3QolOa9auZLXHmeIrFfTnW". So thats why we use password hashing
 
 Sources: https://github.com/helmetjs/helmetm, https://www.oreilly.com/library/view/advanced-express-web/9781783282494/ch05s07.html, https://www.veracode.com/blog/secure-development/fasten-your-helmetjs-part-1-securing-your-express-http-headers#:~:text=Share%20this%20article%3A-,Helmet.,from%20the%20end%2Duser%20perspective. , https://auth0.com/blog/hashing-passwords-one-way-road-to-security/
 
