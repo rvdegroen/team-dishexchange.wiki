@@ -61,7 +61,7 @@ Written by: [Roshnie de Groen](https://github.com/rvdegroen)
 
 Parcel is a webapllication bundler it's a basically a buildtool that can bundle files. Bundle takes different parts of your code like CSS or HTML code and converts it into different bundles. Examples of bundles are development bundles or production bundles. A development bundle is a bundle that you can work on and see your progress in the browser and a production bundle is a bundle that takes your files of your website into something that the browser can understand (ES6 or SASS files. Your files are also smaller and minified if you use bundles and it's going to allow you to use modern features. This way you can compare it to an application or buildtool, but more importantly you can compare it to a webpack, like grunt without configuration.
 
-Advantages of Parcel:
+**Advantages of Parcel:**
 
 1. ZERO configuration needed.
 2. Fast bundle times
@@ -71,9 +71,9 @@ Advantages of Parcel:
 6. Friendly error login
 7. Automatic transforms
 
-   And many more!
+And many more!
 
-Features of Parcel:
+**Features of Parcel:**
 
 1. Development
 2. Code splitting
@@ -87,28 +87,42 @@ Features of Parcel:
 10. Parcel API
 11. Scope hoisting
 
-Languages and Frameworks
+**Languages and Frameworks**
 
-- HTMl
-- CSS
-- JavaScript
-- TypeScript
-- React
-- SVG
-- Images
-- Vue
+- HTMl             
+- CSS              
+- JavaScript       
+- TypeScript       
+- React            
+- SVG              
+- Images           
+- Vue              
+- Sass             
+- Pug
+- Stylus          
+- Less            
+- SugarSS         
+- Elm
+- JSON
+- TOML
+- GraphQL
+- YAML
+- GLSL
+- MDX
+- XML
 
 **How to use Parcel?**
 
-For this project I did not use Parcel. I only did research. But how to use Parcel according to my research?
+For this project I did not use Parcel. I only did research. But how can you use Parcel according to my research?
 
-1. Downloaded Bundle and watched some YouTube video's about Bundle.
-2. 
-3.
-4.
-5.
+1. Go to [https://parceljs.org/docs/](https://parceljs.org/docs/)
+2. Choose the language of your files you want to bundle.
+3. Follow their instruction for each language you chose.
+4. Move your (minified files) bundle files into a dist folder.
+   * Dist folder is a folder with al yout minified files (bundles) and is used on production sites
 
-sources : [https://www.youtube.com/watch?v=ILHn43wsDv0](https://www.youtube.com/watch?v=ILHn43wsDv0)
+Sources : [https://www.youtube.com/watch?v=ILHn43wsDv0](https://www.youtube.com/watch?v=ILHn43wsDv0), [https://parceljs.org/docs/](https://parceljs.org/docs/), [https://stackoverflow.com/questions/23730882/what-is-the-role-of-src-and-dist-folders](https://stackoverflow.com/questions/23730882/what-is-the-role-of-src-and-dist-folders), [https://www.youtube.com/watch?v=ILHn43wsDv0&t=165s](https://www.youtube.com/watch?v=ILHn43wsDv0&t=165s)
+
 Written by: [Vanessa Choe](https://github.com/VanessaChoe)
 
 ## Grunt
