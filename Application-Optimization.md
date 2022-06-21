@@ -143,4 +143,6 @@ When you are doing a lot of manual work everytime, you can easily automate this 
 * Configure tasks you need to run.
 * Run those tasks in the command line while you work.
 
+Sources : https://semaphoreci.com/community/tutorials/getting-started-with-grunt-js
+
 Written by: [Ruben Finnerud](https://github.com/rubenfin)
