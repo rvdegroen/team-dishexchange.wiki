@@ -27,6 +27,11 @@ After you've implemented this in your code, your HTTP headers will look like thi
 ![after helmet](https://github.com/rvdegroen/team-dishexchange/blob/gittest/static/images/uploads/after-helmet.png)
 
 As you can see there is no more vunerable information being display, futhermore there are some more safety functions made for your users and you.
+***
+
+## What is Password hashing?
+
+***
 
 
 Sources: https://github.com/helmetjs/helmetm, https://www.oreilly.com/library/view/advanced-express-web/9781783282494/ch05s07.html, https://www.veracode.com/blog/secure-development/fasten-your-helmetjs-part-1-securing-your-express-http-headers#:~:text=Share%20this%20article%3A-,Helmet.,from%20the%20end%2Duser%20perspective.
