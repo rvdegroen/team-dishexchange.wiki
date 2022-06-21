@@ -9,7 +9,7 @@
 
 ## Research Topics
 * [Proper Error Handling](https://github.com/rvdegroen/team-dishexchange/wiki/Proper-Error-Handling---Vanessa)
-* [Helmet](https://github.com/rvdegroen/team-dishexchange/wiki/Helmet)
+* [Helmet and Password hashing](https://github.com/rvdegroen/team-dishexchange/wiki/Helmet)
 * [Compress assets](https://github.com/rvdegroen/team-dishexchange/wiki/Compress-assets)
 * [Passport](https://github.com/rvdegroen/team-dishexchange/wiki/Passport)
 * [Application Optimization](https://github.com/rvdegroen/team-dishexchange/wiki/Application-Optimization)
