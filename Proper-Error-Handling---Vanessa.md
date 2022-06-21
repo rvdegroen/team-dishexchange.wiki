@@ -93,7 +93,7 @@ Example of throw:
 
 **What did we use?**
 
-In our project we used try/catch. My teammate used this method in her code, so to be consistent in code I implemented her method in the rest of the code that needed error handling, like (a)sync functions. 
+In our project we used try/catch. My teammate used try/catch in her code, to be consistent I used try/catch with `(res.status(400).send(err.message)` as wel within the rest of the code that needed error handlings, like (a)sync functions. 
 
        try {
        ...........
@@ -102,15 +102,13 @@ In our project we used try/catch. My teammate used this method in her code, so t
        }
        };
 
-But I also experimented a bit with try/catch. I experimented with the kind of error messages you can receive and how you can test if your error handling works in your code.
+But I also experimented a bit with try/catch. I experimented with the kind of error messages you can receive and how you can test if your error handling works in your code. 
 
+<img width="667" alt="Error handling fout" src="https://user-images.githubusercontent.com/90140769/174793918-86e7d09b-4630-4de4-a144-0268f4f95791.png">
 
+If you take a look at the image here above you can see I used `console.log('Error has occured: ' + err)` instead of `(res.status(400).send(err.message)`. This way if you have an error you'll get the message 'Error has occured' + the kind of error. In the example here below you can see that I removed the letter 'l' in the word false and that it has an error now. Because if you take a look in the terminal you can see this line `Error has occured: ReferenceError: fase is not defined`.
 
-
-If you take a look at the image here above you can see I used ........ and a lot of console.log to see if the error handling works.
-
-
-
+<img width="604" alt="Error handling goed" src="https://user-images.githubusercontent.com/90140769/174793945-d799537a-d20c-40cc-bc28-a807e9b15b07.png">
 
 **Sources**
 
