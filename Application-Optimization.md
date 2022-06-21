@@ -59,25 +59,48 @@ Written by: [Roshnie de Groen](https://github.com/rvdegroen)
 
 **What is Parcel?**
 
+Parcel is a webapllication bundler it's a basically a buildtool that can bundle files. Bundle takes different parts of your code like CSS or HTML code and converts it into different bundles. Examples of bundles are development bundles or production bundles. A development bundle is a bundle that you can work on and see your progress in the browser and a production bundle is a bundle that takes your files of your website into something that the browser can understand (ES6 or SASS files. Your files are also smaller and minified if you use bundles and it's going to allow you to use modern features. This way you can compare it to an application or buildtool, but more importantly you can compare it to a webpack, like grunt without configuration.
 
-**Why would you use Parcel?**
+Advantages of Parcel:
 
-..........
-
-Advantages of Parcel
-
-1. No configuration needed.
-2. Fast, everything is cached , so you never build the same code twice.
-3. Minifying JS, CSS and HTML.
-4. Optimization
-5. Code splitting into bundle
+1. ZERO configuration needed.
+2. Fast bundle times
+3. Minifying files / optimization
+4. Small bundles
+5. Module replacement
+6. Friendly error login
+7. Automatic transforms
 
    And many more!
 
+Features of Parcel:
 
-**How do you use Parcel?**
+1. Development
+2. Code splitting
+3. Resolution
+4. Targets
+5. Production
+6. Bundle inlining
+7. Plugins
+8. CLI
+9. Node emulation
+10. Parcel API
+11. Scope hoisting
 
-For this project I focused on bundling css code into a dist folder. This is how I worked:
+Languages and Frameworks
+
+- HTMl
+- CSS
+- JavaScript
+- TypeScript
+- React
+- SVG
+- Images
+- Vue
+
+**How to use Parcel?**
+
+For this project I did not use Parcel. I only did research. But how to use Parcel according to my research?
 
 1. Downloaded Bundle and watched some YouTube video's about Bundle.
 2. 
@@ -85,6 +108,7 @@ For this project I focused on bundling css code into a dist folder. This is how 
 4.
 5.
 
+sources : [https://www.youtube.com/watch?v=ILHn43wsDv0](https://www.youtube.com/watch?v=ILHn43wsDv0)
 Written by: [Vanessa Choe](https://github.com/VanessaChoe)
 
 ## Grunt
