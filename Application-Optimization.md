@@ -128,8 +128,19 @@ Written by: [Vanessa Choe](https://github.com/VanessaChoe)
 
 ## Grunt
 
-* What is it?
-* Why would you use it?
-* How do you use it?
+### What is Grunt?
+Grunt.js is a JavaScript task runner. It can be used to automate various tasks for your application with minimum effort which increases the developer's productivity.
+
+### Why would you use Grunt?
+When you are doing a lot of manual work everytime, you can easily automate this with grunt, the configuration takes some time to set up, needs some project and asset planning but it will save you a lot of time in the long-run. If you work in a team environment that means you can work with a set of unified commands and everyone will share a common workflow.
+
+### How do you use Grunt?
+
+* Install Node.js and Grunt.
+* Create package.json and list dependencies (Grunt and plugins).
+* Install NPM modules.
+* Create Gruntfile.js.
+* Configure tasks you need to run.
+* Run those tasks in the command line while you work.
 
 Written by: [Ruben Finnerud](https://github.com/rubenfin)
