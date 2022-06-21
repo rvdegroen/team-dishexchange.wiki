@@ -38,15 +38,25 @@ In this project, I worked whit Node.js. Node.js is a templating language that yo
 
 **Try/catch**
 
-Try/Catch is a piece of code that you can use that handles errors for (a)synchronous operations.  Try defines a code block to run and catch defines a code block to handle any error.
+Try/Catch is a piece of code that you can use that handles errors for (a)synchronous operations.  Try, defines a code block to run and catch, defines a code block to handle any error. 
 
-Random example of try/catch:
+Example of try/catch in our project:
 
+        const like = async (req, res) => {
         try {
-        var name = ;
-        } catch (error) { 
-        console.log.error(error);
+        await dishesCollection.updateOne(
+        {
+        _id: ObjectId(req.body.like),
+        },
+        {
+        $set: { like: true },
         }
+        );
+        res.redirect("/favorite-dishes");
+        } catch (err) {
+        res.status(400).send(err.message);
+        }
+        };
 
 **Async callback errors**
 
@@ -81,9 +91,25 @@ Example of throw:
        }
        catch
 
-**What did I use?**
+**What did we use?**
 
-In our project we used........................
+In our project we used try/catch. My teammate used this method in her code, so to be consistent in code I implemented her method in the rest of the code that needed error handling, like (a)sync functions. 
+
+       try {
+       ...........
+       } catch (err) {
+       res.status(400).send(err.message);
+       }
+       };
+
+But I also experimented a bit with try/catch. I experimented with the kind of error messages you can receive and how you can test if your error handling works in your code.
+
+
+
+
+If you take a look at the image here above you can see I used ........ and a lot of console.log to see if the error handling works.
+
+
 
 
 **Sources**
