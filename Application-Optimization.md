@@ -120,7 +120,7 @@ For this project I did not use Parcel. I only did research. But how can you use 
 2. Go to [https://parceljs.org/docs/](https://parceljs.org/docs/)
 3. Choose the language of your files you want to bundle.
 4. Follow their instruction for each language you chose.
-5. Move your (minified files) bundle files into the dist folder.
+5. Move your (minified files) bundles into the dist folder.
 
 Sources : [https://www.youtube.com/watch?v=ILHn43wsDv0](https://www.youtube.com/watch?v=ILHn43wsDv0), [https://parceljs.org/docs/](https://parceljs.org/docs/), [https://stackoverflow.com/questions/23730882/what-is-the-role-of-src-and-dist-folders](https://stackoverflow.com/questions/23730882/what-is-the-role-of-src-and-dist-folders), [https://www.youtube.com/watch?v=ILHn43wsDv0&t=165s](https://www.youtube.com/watch?v=ILHn43wsDv0&t=165s)
 
