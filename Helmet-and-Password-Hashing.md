@@ -2,7 +2,7 @@
 
 - [title of whatever](#title-of-whatever)
 
-## What is Helmet?
+# What is Helmet?
 
 ***
 
@@ -30,7 +30,7 @@ As you can see there is no more vunerable information being displayed, futhermor
 ***
 
 
-## What is Password hashing?
+# What is Password hashing?
 
 ***
 
