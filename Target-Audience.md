@@ -1,7 +1,7 @@
 # Table of Contents
 
-- [title of whatever](#title-of-whatever)
-
+- [Target Audience](#target-audience)
+- [How do I reach my audience?](#how-do-i-reach-my-audience-)
 
 # Target Audience
 
