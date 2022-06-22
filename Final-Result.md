@@ -6,7 +6,7 @@
 
 Below of here you can see the final result of our application with empty states and used states. 
 
-![final product dish exchange](https://imgur.com/r00pRtZ)
+![final product dish exchange](https://i.imgur.com/r00pRtZ.png)
 
 # Room for Improvements
 
