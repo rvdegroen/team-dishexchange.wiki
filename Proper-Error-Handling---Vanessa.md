@@ -1,4 +1,9 @@
-## What is Error Handling?
+# Table of Contents
+
+- [What is Error Handling?](#what-is-error-handling-)
+- [Solving errors](#solving-errors)
+
+# What is Error Handling?
 
 What is error handling? Every developer has errors while running their code. Errors can be handled automatically by running alternative code to accomplish the same task or by informing the user or developer about the error. Trying to avoid and fixing these errors, is called error handling. There are two types of errors every developer has to deal with. Programmer errors and genuine problems. 
 
@@ -32,7 +37,7 @@ Examples of Programmer errors:
 
 The challenge is to handle these errors whitout creating other errors. Luckily, there are different ways to solve these errors.
 
-## Solving errors
+# Solving errors
 
 In this project, I worked whit Node.js. Node.js is a templating language that you can use, to work with MongoDB. There are different ways in Node.js to solve errors, I will explain some of them: 
 
