@@ -4,7 +4,7 @@
 
 # Wireflow & Hi-Fi
 
-You can see the wireflow of our applicaton here below. This is also our Hi-Fi. 
+You can see the wireflow of our applicaton here below. This is also our Hi-Fi. I made our first version of my Hi-Fi. It is not entirely complete, because my plan was to make a wireframe, but making a hi-fi really helped me visualize the entire concept.
 
 ![wireflow dish exchange](https://i.imgur.com/TcUWzO0.png)
 
