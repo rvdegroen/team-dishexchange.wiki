@@ -1,6 +1,7 @@
 # Table of Contents
 
-- [title of whatever](#title-of-whatever)
+- [Job Stories](#job-stories)
+- [Chosen Job Stories](#chosen-job-stories)
 
 # Job Stories
 
