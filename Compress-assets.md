@@ -30,14 +30,14 @@ You basically only need a few lines in your project. Here below you can find the
 
 Like I said earlier, you have different options that you can use to compress your application further. You can set the following options:
 
-ChunkSize
-Filter = "A function to decide if the response should be considered for compression", this way you can choose manually when to compress or not (http://expressjs.com/en/resources/middleware/compression.html)
-Level = Can be used as integer in a range of 0 (no compression) and 9 (max compression) The level for zlib compression to apply to responses. The default value is -1 (equivalent to 6) or Z_DEFAULT_COMPRESSION
-MemLevel = Is an integer between 1 and 9 and specifies how much memory should be allocated for the internal compression. The default value is 8 or zlib.Z_DEFAULT_MEMLEVEL
-Strategy = Used to "tune" compression algorithm. You can use for example: `zlib.Z_DEFAULT_STRATEGY` for normal data, `zlib.Z_HUFFMAN_ONLY` for better compression of PNG image data
-Threshold = "Byte threshold for the response of the body size before the compression is considered for the response" (http://expressjs.com/en/resources/middleware/compression.html)
-WindowBits = The default value is 15 or zlib.Z_DEFAULT_WINDOWBITS
-.Filter = used to make your own filter instead of the default function
+* ChunkSize = the default value is 16384 or zlib.Z_DEFAULT_CHUNK
+* Filter = "A function to decide if the response should be considered for compression", this way you can choose manually when to compress or not (http://expressjs.com/en/resources/middleware/compression.html)
+* Level = Can be used as integer in a range of 0 (no compression) and 9 (max compression) The level for zlib compression to apply to responses. The default value is -1 (equivalent to 6) or Z_DEFAULT_COMPRESSION
+* MemLevel = Is an integer between 1 and 9 and specifies how much memory should be allocated for the internal compression. The default value is 8 or zlib.Z_DEFAULT_MEMLEVEL
+* Strategy = Used to "tune" compression algorithm. You can use for example: `zlib.Z_DEFAULT_STRATEGY` for normal data, `zlib.Z_HUFFMAN_ONLY` for better compression of PNG image data
+* Threshold = "Byte threshold for the response of the body size before the compression is considered for the response" (http://expressjs.com/en/resources/middleware/compression.html)
+* WindowBits = The default value is 15 or zlib.Z_DEFAULT_WINDOWBITS
+* .Filter = used to make your own filter instead of the default function
 
 For more information on the usage of the options, you can go to: https://nodejs.org/api/zlib.html#zlib_memory_usage_tuning
 
