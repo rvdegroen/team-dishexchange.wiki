@@ -1,1 +1,1 @@
-Wiki Team Dish Exchange | [Dave](https://github.com/davidsd29) | [Ruben Finnerud](https://github.com/rubenfin) | [Vanessa](https://github.com/VanessaChoe) | [Roshnie](https://github.com/rvdegroen) | 
+Wiki Team Dish Exchange | [Dave](https://github.com/davidsd29) | [Ruben](https://github.com/rubenfin) | [Vanessa](https://github.com/VanessaChoe) | [Roshnie](https://github.com/rvdegroen) | 
