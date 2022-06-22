@@ -2,6 +2,12 @@
 
 - [title of whatever](#title-of-whatever)
 
-# Changes we made 
+# Final Product
 
-# End result
+Below of here you can see the final result of our application with empty states and used states. 
+
+![final product dish exchange](https://imgur.com/r00pRtZ)
+
+# Room for Improvements
+
+There are alot of things we could have changed in the app, but due to our deadline, we just don't have the time to do that anymore.
