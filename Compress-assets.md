@@ -4,7 +4,7 @@
 - [Why Would you Use Compression?](#why-would-you-use-compression-)
 - [How do you use Compression?](#how-do-you-use-compression-)
 
-My topic is: Compress assets that get send to the client
+My, Roshnie de Groen, topic is: Compress assets that get send to the client.
 
 # What is Compression of Assets?
 
