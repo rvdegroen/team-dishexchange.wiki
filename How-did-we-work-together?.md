@@ -1,6 +1,8 @@
 # Table of Contents
 
-- [title of whatever](#title-of-whatever)
+- [Choosing a Project](#choosing-a-project)
+- [Setting Things Up](#setting-things-up)
+- [What did we Learn?](#what-did-we-learn-)
 
 # Choosing a Project
 
