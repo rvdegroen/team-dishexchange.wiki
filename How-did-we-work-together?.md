@@ -8,7 +8,17 @@ Within this school course, we started out with our individual project and had to
 
 # Setting Things Up
 
+## Dropbox
+
 We started out in dropbox to take notes and to easily document important information: https://www.dropbox.com/scl/fi/5n6978yylpmv5u8ik6c2l/Team-Dish-Exchange.paper?dl=0&rlkey=ai2qoirtd9dq3x47eoseyhi8t . It's very "raw" content-wise, because it was a temporary thing we used. It was just a place to gather all the information at the time. 
+
+## Linter
+
+We all had experience with EsLint, hence is also why we choose to use EsLint as our linter. It didn't work for everyone as good, we tried to fix it, but it took too long to figure it out so we just let it be. 
+
+## Formatter
+
+We choose Prettier, because we all had experience with this formatter. For our formatter, we made a `.prettierrc` to configure the formatter. 
 
 # What did we Learn?
 
