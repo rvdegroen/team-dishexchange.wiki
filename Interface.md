@@ -1,6 +1,8 @@
 # Table of Contents
 
-- [title of whatever](#title-of-whatever)
+- [Device](#device)
+- [Wireflow & Hi-Fi](#wireflow---hi-fi)
+- [The Matching Screen](#the-matching-screen)
 
 # Device
 
