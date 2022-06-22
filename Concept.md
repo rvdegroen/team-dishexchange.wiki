@@ -1,6 +1,9 @@
 # Table of Contents
 
-- [title of whatever](#title-of-whatever)
+- [Table of Contents](#table-of-contents)
+- [What is Dish Exchange?](#what-is-dish-exchange)
+- [Why this Concept?](#why-this-concept)
+- [Minimum Age Requirement](#minimum-age-requirement)
 
 # What is Dish Exchange?
 
