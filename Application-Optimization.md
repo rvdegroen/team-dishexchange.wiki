@@ -7,7 +7,7 @@
 - [Parcel](#parcel)
 - [Grunt](#grunt)
 
-## What is application optimization?
+# What is application optimization?
 
 To deliver a good web application for your customer, you want the customer to be able to go through the website quickly without waiting for a long time. There are several useful tools for this. This is called production optimization.
 There are also a few basic things that you can apply such as:
@@ -19,9 +19,9 @@ There are also a few basic things that you can apply such as:
 5. Code splitting (JS, CSS, and HTML can be split into smaller parts)
 
 
-## Why would you optimize your application?
+# Why would you optimize your application?
 
-Depending on your device and it's spect, you can make your application quicker for different devices. Usually if you have an older device for example, with worse specs, you can feel the difference when a application is optimized and when it's not. If it's optimized it will most likely be quicker than when it's not.
+Depending on your device and it's specs, you can make your application quicker for different devices. Usually if you have an older device for example, with worse specs, you can feel the difference when a application is optimized and when it's not. If it's optimized it will most likely be quicker than when it's not.
 
 Your application can also make a difference in bandwidth. This is more of an issue for financial purposes. If you have a larger bandwidth use, then your application will most likely cost more money, because you want users to be able to use your application, so you would need to pay more for more bandwidth.
 
@@ -29,9 +29,9 @@ In our application we are going to apply lazy loading. this means that the conte
 We want to apply the sass tool. In the following headings we are going to explain what it is and why we are going to use it.
 
 
-## Sass
+# Sass
 
-### What is it?
+## What is it?
 
 Sass ('Syntactically awesome style sheets)  is a CSS preprocessor, which adds special features such as variables, nested rules and mixins into regular CSS.
 #### CSS preprocessor
@@ -47,7 +47,7 @@ In css variables are written as var(--name) and in sass you only need to put the
 
 Written by: [Dave Dankwah](https://github.com/davidsd29)
 
-## Gulp
+# Gulp
 
 * What is it?
 * Why would you use it?
@@ -55,7 +55,7 @@ Written by: [Dave Dankwah](https://github.com/davidsd29)
 
 Written by: [Roshnie de Groen](https://github.com/rvdegroen)
 
-## Parcel
+# Parcel
 
 **What is Parcel?**
 
@@ -126,7 +126,7 @@ Sources : [https://www.youtube.com/watch?v=ILHn43wsDv0](https://www.youtube.com/
 
 Written by: [Vanessa Choe](https://github.com/VanessaChoe)
 
-## Grunt
+# Grunt
 
 ### What is Grunt?
 Grunt.js is a JavaScript task runner. It can be used to automate various tasks for your application with minimum effort which increases the developer's productivity.
@@ -134,7 +134,7 @@ Grunt.js is a JavaScript task runner. It can be used to automate various tasks f
 ### Why would you use Grunt?
 When you are doing a lot of manual work everytime, you can easily automate this with grunt, the configuration takes some time to set up, needs some project and asset planning but it will save you a lot of time in the long-run. If you work in a team environment that means you can work with a set of unified commands and everyone will share a common workflow.
 
-### How do you use Grunt?
+## How do you use Grunt?
 
 * Install Node.js and Grunt.
 * Create package.json and list dependencies (Grunt and plugins).
