@@ -244,6 +244,8 @@ To improve the optimization of your fonts, you can use attributes like:
 1. `rel=preload` with `crossorigin` = to remove FOUT (if you don't put `crossorigin`, it will ignore the preload).
 2. `as="font" type="font/woff2"` = this helps the browser to prioritize the download of this resource
 
+This is also exactly what I used for in this project.
+
 ## Checking your Font Optimization
 
 If you want to check the speed of your text being loaded in, you can load your application and run lighthouse. This will tell you the improvements you can make to your website or application regarding optimization.
