@@ -1,7 +1,7 @@
 # Table of Contents
 
 - [Device](#device)
-- [Wireflow & Hi-Fi](#wireflow---hi-fi)
+- [Wireflow & Hi-Fi](#wireflow-&-hi-fi)
 - [The Matching Screen](#the-matching-screen)
 
 # Device
