@@ -1,6 +1,8 @@
 # Table of Contents
 
-- [title of whatever](#title-of-whatever)
+- [Table of Contents](#table-of-contents)
+- [Final Product](#final-product)
+- [Room for Improvements](#room-for-improvements)
 
 # Final Product
 
