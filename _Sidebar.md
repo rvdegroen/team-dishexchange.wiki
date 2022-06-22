@@ -5,7 +5,7 @@
 * [Requirements](https://github.com/rvdegroen/team-dishexchange/wiki/Requirements)
 * [Design & Styling](https://github.com/rvdegroen/team-dishexchange/wiki/Design-&-Styling)
 * [Interface](https://github.com/rvdegroen/team-dishexchange/wiki/Interface)
-* [Final Iterations](https://github.com/rvdegroen/team-dishexchange/wiki/Final-Iterations)
+* [Final Result](https://github.com/rvdegroen/team-dishexchange/wiki/Final-Result)
 
 ## Research Topics
 * [Proper Error Handling](https://github.com/rvdegroen/team-dishexchange/wiki/Proper-Error-Handling---Vanessa)
