@@ -13,4 +13,4 @@ I want a non-serif font to bring out the modern and minimalistic vibe for the te
 # Moodboard
 
 For the styling, I've looked up several images to use as inspiration for my screen design.
-![Moodboard](https://imgur.com/IdLm4lC)
+![Moodboard](https://i.imgur.com/IdLm4lC.png)
