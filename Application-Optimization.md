@@ -50,6 +50,23 @@ Written by: [Dave Dankwah](https://github.com/davidsd29)
 # Gulp
 
 * What is it?
+- gulp is a task runner
+- gulp can watch your files and run tasks if there are changes
+- gulp can automate workflows and can run multiple tasks in parallel/serial
+- gulp makes it easy to do common tasks such as moving files, copying, renaming
+or more complicated tasks like minifying css, creating css maps, compiling sass to css
+- multiple tasks that run in serial can use the previous task's output as input
+- lets you define tasks by name
+-  you can run tasks by name
+- you can define a default task that can run multiple tasks in serial for instance
+- complicated things are made simple with plugins
+
+- there are different plugins for gulp
+- you can use gulp sass with sass
+
+- watching means whenever smthn changes it will run the function
+- u can add default task
+
 * Why would you use it?
 * How do you use it?
 
