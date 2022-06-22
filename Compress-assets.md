@@ -1,6 +1,8 @@
 # Table of Contents
 
-- [title of whatever](#title-of-whatever)
+- [What is Compression of Assets?](#what-is-compression-of-assets-)
+- [Why Would you Use Compression?](#why-would-you-use-compression-)
+- [How do you use Compression?](#how-do-you-use-compression-)
 
 My topic is: Compress assets that get send to the client
 
