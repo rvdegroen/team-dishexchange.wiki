@@ -49,26 +49,56 @@ Written by: [Dave Dankwah](https://github.com/davidsd29)
 
 # Gulp
 
-* What is it?
-- gulp is a task runner
-- gulp can watch your files and run tasks if there are changes
-- gulp can automate workflows and can run multiple tasks in parallel/serial
-- gulp makes it easy to do common tasks such as moving files, copying, renaming
-or more complicated tasks like minifying css, creating css maps, compiling sass to css
-- multiple tasks that run in serial can use the previous task's output as input
-- lets you define tasks by name
--  you can run tasks by name
-- you can define a default task that can run multiple tasks in serial for instance
-- complicated things are made simple with plugins
+## What is Gulp? 
 
-- there are different plugins for gulp
-- you can use gulp sass with sass
+Gulp is a task runner that uses node.js as platform. With Gulp you can build system automated tasks for example for: HTML, CSS, JS and even Sass, you can compile them and minify them. With Gulp you can do simple tasks, such as move files, copy them and rename them. It let's you define tasks by name and run tasks by name. 
 
-- watching means whenever smthn changes it will run the function
-- u can add default task
+## Why use Gulp? 
 
-* Why would you use it?
-* How do you use it?
+Tasks such as compiling Sass files to CSS, combining multiple javascript files, minifying javascript & css files, can automatically run when a file change has been detected. This makes Gulp flexible to use and enhances your workflow. Gulp also has different plug-ins's to make your life easier. 
+
+## How do you use it?
+
+You need to add three folders 
+
+1. First you'll have to make a configure file for Gulp, called `gulpfile.js` in your `root` working branch. In this file you will write all the tasks Gulp will have to run for you. 
+2. You'll also have to make an app folder. In this folder you will put all your javascript files (script.js) and your SASS files (style.scss). `You can change the files in this folder.
+3. You'll also have to make a dist folder. This folder will store the compiled files, after running the code that's written in `gulpfile.js`. You cannot change the files in this folder.  
+
+To use the modules you installed, such as gulp, sass, cssnano, concat and uglify, you will have to `require` these modules at the top of your `gulpfile.js`. 
+
+After this you can finally add code for tasks you want to run in the `gulpfile.js`
+
+To run Gulp, you simply have to type in `gulp` in your terminal. This will run the code you have written in the configure file called `gulpfile.js`.
+
+The way you add a task in Gulp is as following: 
+```
+gulp.task('[Function Name]', function(){    
+   // Do stuff here 
+}
+```
+
+There are several main functions in Gulp, with each their own purpose, such as: 
+1. `.task()` = creates a task 
+2. `.src()` = Indetifies which files you're looking for
+3. `.pipe()` = Adds a function to the Node stream
+4. `.dest()` = Writes the results of the file into a specific location
+5. `.watch()` = Detects changes within files and updates them automatically
+
+I copied this code from: https://www.freecodecamp.org/news/super-simple-gulp-tutorial-for-beginners-45141974bfe8/. This is to give you an example of how it would look like when you write the code: 
+
+```
+gulp.task('sass', function(){    
+    return gulp.src('app/style.scss')       
+        .pipe(sass())       
+        .pipe(cssnano())       
+        .pipe(gulp.dest('dist/css')); 
+});
+```
+
+Sources: 
+https://gulpjs.com/
+https://www.freecodecamp.org/news/super-simple-gulp-tutorial-for-beginners-45141974bfe8/
 
 Written by: [Roshnie de Groen](https://github.com/rvdegroen)
 
