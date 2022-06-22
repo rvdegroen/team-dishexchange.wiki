@@ -16,6 +16,7 @@ My job stories are:
 - I want to be able to see and change my profile, in case my information changes.
 - I want to be able to edit dishes in case my recipe changes.
 - I want to be able to delete dishes that I don't want people to match with.
+- The user needs to be able to upload an image for the dish, so others will have a better idea of what they're matching for.
 
 # Chosen Job Stories
 
@@ -27,10 +28,11 @@ So there are several job stories for several functions. Unfortunately this proje
 4. I want to be able to delete dishes that I don't want people to match with.
 5. I want to be able to like certain dishes, so the app knows which dish I'd rather want people to match with. 
 6. I want to be able to see and change my profile, in case my information changes.
+7. The user needs to be able to upload an image for the dish, so others will have a better idea of what they're matching for.
 
 For the job stories we will have the following functions: 
 
 - Login & Register
-- Add, delete & edit a dish
+- Add (+ image), delete & edit a dish
 - View & edit profile
 - Like a dish
