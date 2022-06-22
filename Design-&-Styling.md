@@ -1,6 +1,5 @@
 # Table of Contents
 
-- [Table of Contents](#table-of-contents)
 - [Look and Feel](#look-and-feel)
 - [Typgraphy](#typgraphy)
 - [Moodboard](#moodboard)
