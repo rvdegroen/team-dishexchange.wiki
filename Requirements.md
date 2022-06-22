@@ -18,6 +18,7 @@ The job stories gives us more insight about the user’s needs. Keeping the job 
 
 ## Should have
 
+* Add a picture of your dish
 * Edit your profile
 * Edit your password
 
