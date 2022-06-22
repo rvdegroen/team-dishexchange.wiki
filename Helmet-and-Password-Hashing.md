@@ -1,6 +1,7 @@
 # Table of Contents
 
-- [title of whatever](#title-of-whatever)
+- [What is Helmet?](#what-is-helmet-)
+- [What is Password hashing?](#what-is-password-hashing-)
 
 # What is Helmet?
 
