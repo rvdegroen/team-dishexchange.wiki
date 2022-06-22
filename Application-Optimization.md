@@ -6,6 +6,7 @@
 - [Gulp](#gulp)
 - [Parcel](#parcel)
 - [Grunt](#grunt)
+- [Fonts Optimization](#fonts-optimization)
 
 # What is application optimization?
 
@@ -193,3 +194,31 @@ When you are doing a lot of manual work everytime, you can easily automate this 
 Sources : https://semaphoreci.com/community/tutorials/getting-started-with-grunt-js
 
 Written by: [Ruben Finnerud](https://github.com/rubenfin)
+
+# Fonts Optimization
+
+## What is fonts optimization?
+
+Nowadays so many websites use web fonts and all of these fonts are different sources the user needs to acquire when they're visiting your website, which means that it is possible that the web fonts you're using for your website can slow down your machine. To tackle this issue, there's a very simple solution and that's when fonts optimization comes into play. Fonts optimization means that your fonts are optimized by the way they're loaded into the website. This improves the user experiences. 
+
+## Web Fonts
+
+There are two types of basic web fonts: 
+
+1. Web-safe fonts = Standard & pre-installed on different devices
+2. Webfonts = Fonts that are not standard & pre-installed, so they must be downloaded by the browser
+
+## Hosting Webfonts
+
+When you want to use a webfont instad of a web-safe font, it needs to be downloaded or "stored" somewhere on your device and this is called "hosting". There are two options to "host" web fonts: 
+
+1. Self-hosting = Saving the resources of the font on your webserver with your website files 
+2. Third-party hosting = Using a font-service like Google (will fail when there's an outage of their server)
+
+## FOUT - Flash of Unstyled Text
+
+## FOIT - Flash of Invisible Text
+
+Sources: https://wp-rocket.me/blog/guide-web-font-optimization/#section-3 https://dev.to/masakudamatsu/loading-google-fonts-and-any-other-web-fonts-as-fast-as-possible-in-early-2021-4f5o https://www.youtube.com/watch?v=vTf9HRTWKtM
+
+Written by: [Roshnie de Groen](https://github.com/rvdegroen)
