@@ -15,5 +15,4 @@
 * [Application Optimization](https://github.com/rvdegroen/team-dishexchange/wiki/Application-Optimization)
 
 ## About our Team
-* [About us](https://github.com/rvdegroen/team-dishexchange/wiki/About-us)
 * [How did we work together?](https://github.com/rvdegroen/team-dishexchange/wiki/How-did-we-work-together%3F)
