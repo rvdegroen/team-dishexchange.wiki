@@ -99,7 +99,11 @@ gulp.task('sass', function(){
 
 ## Implementation
 
+### Implementation in a different branch
+
 The way I implemented gulp was in a branch called [`gulp-implementation`](https://github.com/rvdegroen/team-dishexchange/tree/gulp-implementation). This was because I wasn't able to do this within the first deadline of this project. Other people also had to work on things like grunt and parcel, so we decided to these optimization things in our own branches to have to least amount of hinder from each other. 
+
+### Plugins
 
 On the following website: https://gulpjs.com/plugins, you can find all sorts of plugins for gulp. I went through this list and looked for plugins that sounded familair to me, such as: gulp-sass (because we're using sass in our project), gulp-uglify (to minify javascript files), gulp-concat (bundle or concatenating multiple javascript files) and gulp-watch (watches your files for changes and adjust them for you automatically). I pretty much decided to try it out with just a few in this list instead of making it too complicated, because I'm the type of person that bites of more than I can chew and then I realize I've been wasting a lot of time on something I can't even finish sooo... I decided to implement the followwing plugins for this reason: 
 
@@ -109,9 +113,9 @@ On the following website: https://gulpjs.com/plugins, you can find all sorts of 
 
 The main goal of using Gulp was mainly for practice for myself to see how Gulp works and how I need to use it. 
 
-## How did I do it?
+### The actual implementation
 
-Setting Gulp up:
+First I set gulp up in my project:
 
 1. I opened the Quickstart for Gulp from: https://gulpjs.com/docs/en/getting-started/quick-start/
 2. I installed the gulp command line utility globally on my computer with `npm install --global gulp-cli`
