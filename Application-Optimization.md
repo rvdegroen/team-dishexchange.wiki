@@ -107,35 +107,14 @@ The way I implemented gulp was in a branch called [`gulp-implementation`](https:
 
 On the following website: https://gulpjs.com/plugins, you can find all sorts of plugins for gulp. I went through this list and looked for plugins that sounded familair to me, such as: gulp-sass (because we're using sass in our project), gulp-uglify (to minify javascript files), gulp-concat (bundle or concatenating multiple javascript files) and gulp-watch (watches your files for changes and adjust them for you automatically). I pretty much decided to try it out with just a few in this list instead of making it too complicated, because I'm the type of person that bites of more than I can chew and then I realize I've been wasting a lot of time on something I can't even finish sooo... I decided to implement the followwing plugins for this reason: 
 
-1. gulp-sass
-2. gulp-watch
-3. gulp itself (not a plugin of gulp but **very essential**)
+1. gulp-sass = compiling sccs files into css files
+2. gulp-concat = to bundle the compiled css files into one file
 
 The main goal of using Gulp was mainly for practice for myself to see how Gulp works and how I need to use it. 
 
-### The actual implementation
-
-First I set gulp up in my project:
-
-1. I opened the Quickstart for Gulp from: https://gulpjs.com/docs/en/getting-started/quick-start/
-2. I installed the gulp command line utility globally on my computer with `npm install --global gulp-cli`
-3. I installed the gulp packages into my devDependencies with `npm install --save-dev gulp gulp-sass gulp-watch`
-4. With `gulp --version` I checked to see if I had a local version and a global version of gulp
-5. I created a file called `gulpfile.js` in my root folder of my project branch
-6. To test Gulp, I copied the code from the quickstart, pasted it in my project and ran the code by typing `gulp` in my terminal
-
-In my gulpfile: 
-
-7. I required all plugins at the top by writing: 
-```
-const gulp = require("gulp");
-const sass = require("gulp-sass");
-const watch = require("gulp-watch");
-```
-
 ## Things I did different 
 
-I want to talk here about what I did different than when you're normally using gulp. The thing I just really want to adress is that I used my `static` folder for all the files. I didn't wanted to change the name of this folder because to me this project is already big. Everything works the way it's supposed to and I didn't wanted to break anything and go through the entire thing, wasting my precious time on renaming file names. This is also the reason why I don't have a dist file. In future project I would however implement it the way it is documented, because I do understand that if other people would look at my code and they see a dist folder, it's pretty clear of what folder I'm using gulp for. 
+I want to talk here about what I did different than when you're normally using gulp. The thing I just really want to adress is that I used my `static` folder for all the files. I didn't wanted to change the name of this folder because to me this project is already big. Everything works the way it's supposed to and I didn't wanted to break anything and go through the entire thing, wasting my precious time on renaming file names. This is also the reason why I don't have a dist file. In future project I would however implement it the way it is documented, because I do understand that if other people would look at my code and they see a dest folder. 
 
 Sources: 
 https://gulpjs.com/
