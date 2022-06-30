@@ -263,6 +263,10 @@ The issue with font-face is that it takes time to load the font when it loads th
 To improve the optimization of your fonts, you can use attributes like: 
 1. `rel=preload` with `crossorigin` = to remove FOUT (if you don't put `crossorigin`, it will ignore the preload).
 2. `as="font" type="font/woff2"` = this helps the browser to prioritize the download of this resource
+3. `as` will prioritize the preload too
+
+* `Preload` will download and cache a resource, so the browser won't need to keep on dowloading the fonts. 
+* You can use `prefetch` if you don't need a font immediately.  
 
 This is also exactly what I used for in this project.
 
@@ -270,6 +274,6 @@ This is also exactly what I used for in this project.
 
 If you want to check the speed of your text being loaded in, you can load your application and run lighthouse. This will tell you the improvements you can make to your website or application regarding optimization.
 
-Sources: https://wp-rocket.me/blog/guide-web-font-optimization/#section-3 https://dev.to/masakudamatsu/loading-google-fonts-and-any-other-web-fonts-as-fast-as-possible-in-early-2021-4f5o https://www.youtube.com/watch?v=vTf9HRTWKtM https://web.dev/codelab-preload-web-fonts/
+Sources: https://wp-rocket.me/blog/guide-web-font-optimization/#section-3 https://dev.to/masakudamatsu/loading-google-fonts-and-any-other-web-fonts-as-fast-as-possible-in-early-2021-4f5o https://www.youtube.com/watch?v=vTf9HRTWKtM https://web.dev/codelab-preload-web-fonts/ https://3perf.com/blog/link-rels/
 
 Written by: [Roshnie de Groen](https://github.com/rvdegroen)
