@@ -263,11 +263,12 @@ The issue with font-face is that it takes time to load the font when it loads th
 To improve the optimization of your fonts, you can use attributes like: 
 1. `rel=preload` with `crossorigin` = to remove FOUT (if you don't put `crossorigin`, it will ignore the preload).
 2. `as="font" type="font/woff2"` = this helps the browser to prioritize the download of this resource
-3. `as` will prioritize the preload too
-
-* `Preload` will download and cache a resource, so the browser won't need to keep on dowloading the fonts. 
-* You can use `prefetch` if you don't need a font immediately.  
-
+3. `as` will prioritize the preload too.
+4. `Preload` will download and cache a resource, so the browser won't need to keep on dowloading the fonts. 
+5. You can use `prefetch` if you don't need a font immediately.
+6. You can use `preconnect` when you need a resource soon, but the full link/url is stil unknown (for older browser it's `dns-preconnect`).
+7. `Prerender` for a webpage that you know a lot of people will navigate too and you want to increase the render speed.
+8. `Modulepreload` is used for when you need a ES module script soon.
 This is also exactly what I used for in this project.
 
 ## Checking your Font Optimization
